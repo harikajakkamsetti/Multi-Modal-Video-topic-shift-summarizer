@@ -1,0 +1,15 @@
+venv/
+env/
+*.env
+.env
+node_modules/
+dataset/
+data/
+models/
+*.mp4
+*.zip
+*.pt
+*.pth
+*.h5
+*.csv
+__pycache__/
